@@ -41,7 +41,8 @@ func a (){
   返回：/home/XXX/a  
   os.Getwd() //显示当前的目录  
   2. os.Getenv("abc") //获取环境变量
-  3. 相关代码截取![configInit](https://source.prod-v1.nightplus.cn/075b1596a50d4b2ebd838336c7dbc001.jpg)  
+  3. 相关代码截取  
+     ![configInit](https://source.prod-v1.nightplus.cn/075b1596a50d4b2ebd838336c7dbc001.jpg)  
 
 
    
